@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  * {
+    @apply border-brand-700;
+  }
+
+  body {
+    @apply m-0 bg-brand-900 font-sans text-slate-50 antialiased;
+    font-family: 'Space Grotesk', sans-serif;
+    background-image:
+      radial-gradient(circle at top left, rgba(34, 211, 238, 0.12), transparent 22rem),
+      radial-gradient(circle at 85% 10%, rgba(236, 72, 153, 0.12), transparent 18rem),
+      linear-gradient(180deg, #08111f 0%, #111827 100%);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Instrument Serif', serif;
+    letter-spacing: -0.03em;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    @apply outline-none;
+  }
+}
+
+@layer components {
+  .field {
+    @apply w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-slate-500 transition focus:border-cyan-300/50 focus:bg-white/10;
+  }
+}
